@@ -3,9 +3,9 @@
 En muchos sentidos, la  Raspberry Pi 4 mejora las características establecidas por los modelos Pi anteriores. La computadora de placa única no solo admite más RAM, una velocidad de procesador más rápida y periféricos expandidos, sino que los pines GPIO conservan sus funciones estándar establecidas por modelos anteriores junto con funciones adicionales para los pines existentes. Echemos un vistazo a lo que hacen los 40 pines estándar en Pis, luego veremos cada una de estas funciones en detalle. 
 
 <p align="center">
-    <img width="400" src="https://maker.pro/storage/g9KLAxU/g9KLAxUiJb9e4Zp1xcxrMhbCDyc3QWPdSunYAoew.png" alt="Pines GPIO">
-    La lista de pines de Raspberry Pi 4 y siguientes. Imagen cortesía de pinout.xyz.
+    <img  src="https://maker.pro/storage/g9KLAxU/g9KLAxUiJb9e4Zp1xcxrMhbCDyc3QWPdSunYAoew.png" alt="Pines GPIO">
 </p>
+<p align="center">La lista de pines de Raspberry Pi 4 y siguientes. Imagen cortesía de pinout.xyz.</p>
 
 ## Entrada / salida de uso general
 
