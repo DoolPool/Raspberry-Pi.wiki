@@ -1,5 +1,3 @@
-`Welcome to the Raspberry-Pi wiki!`
-
 <p align="center">
   <a href="https://doolpool.com" target="_blank" rel="noopener noreferrer">
     <img width="100" src="https://doolpool.github.io/DoolPool/imggg.png" alt="DoolPool logo">
